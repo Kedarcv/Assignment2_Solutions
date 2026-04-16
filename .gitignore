@@ -1,0 +1,25 @@
+# Build results
+bin/
+obj/
+
+# .NET SDK local install
+local_dotnet/
+dotnethome/
+dotnet-install.sh
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.swp
+
+# NuGet
+*.nupkg
+packages/
+.local/
+
+# OS files
+.DS_Store
+Thumbs.db
